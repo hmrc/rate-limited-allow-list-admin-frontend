@@ -12,6 +12,7 @@ lazy val microservice = Project("rate-limited-allow-list-admin-frontend", file("
   .settings(PlayKeys.playDefaultPort := 11309)
   .settings(
     TwirlKeys.templateImports ++= Seq(
+      "play.api.mvc.Request",
       "play.twirl.api.HtmlFormat",
       "play.twirl.api.HtmlFormat._",
       "uk.gov.hmrc.govukfrontend.views.html.components._",
