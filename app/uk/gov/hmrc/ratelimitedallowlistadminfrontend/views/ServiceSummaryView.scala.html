@@ -16,7 +16,7 @@
 
 @this(layout: Layout, govukBreadcrumbs: GovukBreadcrumbs)
 
-@(service: String, vm: ServiceSummaryViewModel, mode: UserMode)(implicit request: UserRequest[_], messages: Messages)
+@(service: String, vm: ServiceSummaryViewModel, mode: UserMode)(implicit request: Request[_], messages: Messages)
 
 @breadcrumbs = {
   @govukBreadcrumbs(crumb.home > crumb.current("rlal.service_summary.breadcrumb", service))
